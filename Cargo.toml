@@ -1,0 +1,14 @@
+[workspace]
+members = [
+    "crates/core",
+    "crates/config",
+    "crates/transport",
+    "crates/crypto",
+    "crates/device",
+    "crates/api",
+    "crates/observe",
+    "bins/tincd-rs",
+    "bins/tincctl-rs",
+]
+
+resolver = "2"
